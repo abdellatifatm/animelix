@@ -1,15 +1,85 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Animelex — Sign Up</title><meta name="description" content="Sign in to Animelex.">
-<link rel="icon" href="img/icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head><body><header class="nav"><a class="logo" href="index.html">ANIME<strong>LEX</strong></a>
-<button class="burger" aria-label="Menu" aria-expanded="false">☰</button>
-<nav class="links"><a href="index.html">Home</a><a href="index.html#anime">Anime</a><a href="index.html#movies">Movies</a><a href="index.html#mylist">My List</a><a class="btn btn-ghost" href="signin.html">Sign In</a></nav></header><main class="auth"><form class="auth-card" onsubmit="return demoAuth(event)"><h1>Create your account</h1>
-<p class="muted">Watch free anime series and movies, anywhere.</p>
-<label>Email<input type="email" required placeholder="you@example.com" autocomplete="email"></label>
-<a class="btn btn-green btn-lg full" href="signin-step2.html">Next</a>
-<p class="muted">Already have an account? <a href="signin.html">Sign in</a></p></form></main><footer id="footer"><div class="foot-grid">
-<div><a class="logo" href="index.html">ANIME<strong>LEX</strong></a><p>Stream free anime series and movies, anywhere.</p></div>
-<div><h4>Browse</h4><a href="index.html#anime">Anime Series</a><a href="index.html#movies">Anime Movies</a><a href="signin.html">Sign In</a><a href="signup.html">Sign Up</a></div>
-<div><h4>Created by</h4><p>Abdellatif Ait Mahda<br>Anas Farchakh<br>Ismail Drissi</p></div>
-<div><h4>Get the app</h4><img class="badge" src="img/google-play-badge.svg" alt="Get it on Google Play"><img class="badge" src="img/app-store-badge.svg" alt="Download on the App Store"></div>
-</div><p class="copy">© 2022–2026 Animelex · All rights reserved</p></footer><script src="app.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="signup.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="fixes.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <title>Animelex-SignUp</title>
+    <meta name="description" content="Animelex-SignUp — stream free anime series and movies on Animelex.">
+    <link rel="shortcut icon" href="img/icon.png">
+</head>
+
+<body class="bg-black">
+    <nav>
+        <input type="checkbox" id="check">
+        <label for="check" class="checkbtn" aria-label="Open menu">
+            <i class="fas fa-bars"></i>
+        </label>
+        <label class="logo">ANIME<strong>LEX</strong></label>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#anime">Anime</a></li>
+            <li><a href="index.html#movies">Movies</a></li>
+            <li><a href="#footer">Contact</a></li>
+            <li><a href="signin.html">Sign In</a></li>
+        </ul>
+    </nav>
+    <div class="step1">
+        <div>
+            <img src="img/Devices.png" alt="Devices" loading="lazy" decoding="async">
+        </div>
+        <p>STEP 1 OF 2</p>
+        <h2>Finish setting up your<br>account</h2>
+        <div class="animelix">
+            <p>Animelix is personalized for you. <br> Create a password to watch on any <br> device at any time.
+            </p>
+        </div>
+        <a href="signin-step2.html"><input type="button" value="Next" class="main-btn"></a>
+
+
+    </div>
+
+
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="help">
+                <a href="#footer">Help</a>
+                <a href="#footer">Terms of use</a>
+                <a href="#footer">Privacy Policy</a>
+                <p>Ⓒ2022 Animelex | All Right Reserved</p>
+            </div>
+            <center>
+                <div class="social-media">
+
+                    <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <p class="contact">Contact us: <a href="tel:+212689070540" class="number">+212689070540</a></p><br>
+                    <p class="text-secondary" id="created-by"><span class="text-light">Created By:</span><br>Abdellatif
+                        Ait
+                        Mahda <br> Anas Farchakh<br> Ismail Drissi</p>
+
+                </div>
+            </center>
+
+            <div class="store">
+                <img src="img/google-play-badge.svg" alt="google play badge" loading="lazy" decoding="async">
+                <img src="img/app-store-badge.svg" alt="app store badge" loading="lazy" decoding="async">
+
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+
+</html>

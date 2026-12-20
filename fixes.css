@@ -1,0 +1,22 @@
+/* Animelex polish layer: same design, smoother feel + accessibility.
+   Loaded after each page's original stylesheet; overrides nothing visual
+   except motion, focus states and small-screen safety. */
+html{scroll-behavior:smooth}
+::selection{background:#4dbf00;color:#000}
+img{max-width:100%}
+a,button,input,.card-img-top,.anime-like-this{transition:all .25s ease}
+a:focus-visible,button:focus-visible,input:focus-visible,label.checkbtn:focus-visible{
+  outline:2px solid #4dbf00;outline-offset:3px;border-radius:4px}
+.card-img-top:hover,.anime-like-this:hover{transform:translateY(-4px)}
+.main-btn:hover,.watch-button:hover,.list-button:hover{transform:translateY(-2px)}
+nav ul li a:hover{color:#4dbf00}
+#to-top{position:fixed;right:18px;bottom:18px;z-index:99;width:46px;height:46px;border:0;
+  border-radius:50%;background:#4dbf00;color:#000;font-size:20px;cursor:pointer;
+  opacity:0;pointer-events:none;transform:translateY(8px);transition:all .25s ease;
+  box-shadow:0 8px 22px rgba(0,0,0,.45)}
+#to-top.show{opacity:1;pointer-events:auto;transform:none}
+.back{color:#4dbf00;font-weight:600;text-decoration:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
